@@ -25,43 +25,43 @@ Outra grande diferença está no **input/output**: enquanto modelos tradicionais
 
 LLMs funcionam como motores de raciocínio textual e contextual, enquanto os modelos tradicionais operam com dados explícitos e limitados ao que foi treinado.
 
-#### ✅ **2.1.4. Como funciona um LLM?
+#### ✅ **2.1.4. Como funciona um LLM?**
 
 Imagine que um **LLM é como um super leitor e escritor** de textos que foi treinado lendo praticamente toda a internet: notícias, livros, posts, sites, códigos, e muito mais. Ele aprendeu **a prever qual é a próxima palavra mais provável** com base no que veio antes. Veja como esse processo funciona em etapas simples:
 
 ---
 
-#### 🔹 **Etapa 1: O modelo lê muitos textos**
+🔹 **Etapa 1: O modelo lê muitos textos**
 
 Durante o treinamento, o modelo lê bilhões de frases. Ele não entende como um humano, mas **identifica padrões**: por exemplo, vê que "bom dia" costuma aparecer junto, que "cachorro" costuma vir perto de "latir", "animal", "pet" etc.
 
 ---
 
-#### 🔹 **Etapa 2: Ele aprende a prever a próxima palavra**
+🔹 **Etapa 2: Ele aprende a prever a próxima palavra**
 
 O objetivo do treinamento é simples: **adivinhar a próxima palavra** de um texto. Se o modelo vê “O sol está…”, ele precisa prever se a próxima palavra é “brilhando”, “forte” ou “nascendo”. Ele faz isso bilhões de vezes até aprender os padrões da língua.
 
 ---
 
-#### 🔹 **Etapa 3: Tudo vira número**
+🔹 **Etapa 3: Tudo vira número**
 
 Como o computador não entende palavras diretamente, **tudo é transformado em números** usando uma técnica chamada “tokenização”. Cada palavra ou pedaço de palavra vira um número único. Esses números passam por uma arquitetura chamada **Transformer**, que analisa a relação entre palavras anteriores e calcula a melhor resposta.
 
 ---
 
-#### 🔹 **Etapa 4: Ele responde com base no que “lembra”**
+🔹 **Etapa 4: Ele responde com base no que “lembra”**
 
 Quando você faz uma pergunta como “Qual é a capital da França?”, o modelo compara o que você digitou com os padrões que ele aprendeu e **gera a resposta mais provável**: “Paris”. Ele não consulta o Google nem uma base externa, ele apenas **gera texto com base no que aprendeu antes**.
 
 ---
 
-#### 🔹 **Etapa 5: O segredo está no contexto**
+🔹 **Etapa 5: O segredo está no contexto**
 
 Quanto mais contexto você der, **melhor a resposta**. Por exemplo: “Qual a capital da França?” → “Paris”. Mas se você disser: “Estou organizando uma viagem para a Europa e pensei em visitar a França. Qual cidade devo ir para ver os pontos turísticos mais famosos?” → ele ainda vai responder “Paris”, mas com mais detalhes.
 
 ---
 
-#### 🔹 **Etapa 6: Ele não sabe a verdade, apenas padrões**
+🔹 **Etapa 6: Ele não sabe a verdade, apenas padrões**
 
 Um LLM **não sabe o que é verdade ou mentira**. Ele apenas aprendeu padrões. Por isso, às vezes ele “alucina” ou inventa informações. Por isso é tão importante **avaliar o contexto, usar validação e combinar com dados reais (como fazemos em soluções RAG).**
 
@@ -77,7 +77,7 @@ Um LLM **não sabe o que é verdade ou mentira**. Ele apenas aprendeu padrões. 
 
 O pré-treinamento de um LLM (Large Language Model) é a **primeira fase de aprendizado**, em que o modelo lê bilhões de palavras de textos públicos para **aprender padrões da linguagem**. Esse aprendizado não é supervisionado (ninguém diz o que é certo ou errado). Ele funciona com uma tarefa bem simples: **prever qual é a próxima palavra de uma frase**.
 
-#### 🧠 Como funciona na prática?
+**🧠 Como funciona na prática?**
 
 Imagine a frase:  
 **“O céu está muito…”**
@@ -86,13 +86,13 @@ O modelo vê isso e precisa prever a próxima palavra. As opções mais prováve
 
 ---
 
-#### 🔄 Causal Language Model (CLM)
+**🔄 Causal Language Model (CLM)**
 
 Um **Causal LM** (modelo de linguagem causal) só pode ver as palavras anteriores, **nunca o futuro**. É como se ele fosse lendo um texto da esquerda para a direita, passo a passo, sem saber o que vem depois. Isso é importante porque **imita o modo como humanos pensam ao escrever**: com base no que já foi dito, decidimos o que virá a seguir.
 
 ---
 
-#### 📚 Analogia simples:
+**📚 Analogia simples:**
 
 Pense no LLM como um jogo de **“complete a frase”**, onde o jogador vai ficando cada vez melhor conforme joga milhares de vezes. Com o tempo, ele se torna um “especialista” em prever palavras, frases e até estruturas inteiras com base no que já viu.
 
@@ -104,7 +104,7 @@ Após o pré-treinamento, onde um modelo aprende a prever a próxima palavra com
 
 ---
 
-#### 🔧 **O que é o ajuste fino supervisionado (Supervised Fine-tuning)?**
+🔧 **O que é o ajuste fino supervisionado (Supervised Fine-tuning)?**
 
 O ajuste fino supervisionado consiste em continuar o treinamento do modelo base utilizando **um conjunto de dados rotulado**, ou seja, dados onde cada entrada já tem uma saída correta.  
 Exemplo:
@@ -119,7 +119,7 @@ O modelo aprende a **associar comandos ou perguntas a respostas desejadas**, tor
 
 ---
 
-#### 🧭 **Instruction-tuned: o que muda?**
+🧭 **Instruction-tuned: o que muda?**
 
 Instruction-tuning vai além do simples ajuste com dados. Ele **ensina o modelo a entender e responder a comandos formulados como instruções**, como “explique”, “liste”, “resuma”, “compare”, “responda como um especialista”, etc.  
 Ao invés de apenas prever a próxima palavra, o modelo agora é otimizado para **obedecer a uma tarefa definida por linguagem natural**.
@@ -135,7 +135,7 @@ Esse tipo de ajuste é o que torna modelos como **GPT-3.5-turbo**, **GPT-4**, **
 
 ---
 
-#### 🧠 **Por que isso é importante?**
+🧠 **Por que isso é importante?**
 
 Modelos que passam por instruction tuning:
 
@@ -152,7 +152,7 @@ Modelos que passam por instruction tuning:
 
 ---
 
-##### ⚖️ Comparando:
+**⚖️ Comparando:**
 
 |Tipo de Modelo|Comportamento Básico|
 |---|---|
@@ -162,7 +162,7 @@ Modelos que passam por instruction tuning:
 
 ---
 
-##### 💡 Curiosidade:
+**💡 Curiosidade:**
 
 O dataset **FLAN**, criado pelo Google, foi um dos primeiros conjuntos de dados para instruções em larga escala. Já a OpenAI usou datasets internos baseados em **Human Feedback + Instructions**, o que levou aos modelos InstructGPT e, posteriormente, ao ChatGPT.
 
@@ -172,7 +172,7 @@ Com a popularização das LLMs (Large Language Models), surgiu uma divisão impo
 
 ---
 
-##### 🔐 **Modelos Proprietários (Closed-Source)**
+🔐 **Modelos Proprietários (Closed-Source)**
 
 São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dados de treinamento abertos ao público**. Exemplos:
 
@@ -187,7 +187,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - **Amazon Titan**
     
 
-##### 🧩 Características:
+**🧩 Características:**
 
 - Acesso via API (paga)
     
@@ -327,7 +327,7 @@ Por isso, os modelos dividem o texto em **tokens menores e reutilizáveis**. Ass
 
 #### ⚙️ **Algoritmos de Tokenização mais usados**
 
-##### 🔹 **1. BPE – Byte Pair Encoding**
+#🔹 **1. BPE – Byte Pair Encoding**
 
 **Byte Pair Encoding (BPE)** é um método que começa com **caracteres individuais** e combina os pares de caracteres mais frequentes em novos tokens. Repete esse processo até construir um vocabulário otimizado.
 
@@ -347,7 +347,7 @@ Muito usado em: **GPT-2, GPT-3, GPT-4, LLaMA**
 
 ---
 
-##### 🔹 **2. WordPiece**
+#🔹 **2. WordPiece**
 
 O **WordPiece** foi criado pelo Google (usado no BERT) e é similar ao BPE, mas com foco em **maximizar a probabilidade estatística** dos pares que serão unidos.
 
@@ -1028,7 +1028,7 @@ O termo foi popularizado em 2022 por pesquisas como _“Emergent Abilities of La
 
 ---
 
-###### 🔹 **7.3.1. Raciocínio passo a passo (chain-of-thought)**
+##🔹 **7.3.1. Raciocínio passo a passo (chain-of-thought)**
 
 Modelos grandes conseguem **raciocinar em etapas**, mesmo que não tenham sido treinados especificamente para isso.
 
@@ -1043,7 +1043,7 @@ Resposta: 6.
 
 ---
 
-###### 🔹 **7.3.2. Compreensão contextual avançada**
+##🔹 **7.3.2. Compreensão contextual avançada**
 
 Modelos maiores começam a entender **referências, ironias, pronomes ambíguos, mudanças de assunto**, mesmo que a linguagem esteja cheia de ruídos ou informalidades.
 
@@ -1056,7 +1056,7 @@ LLM: “Sim, Satya Nadella ainda é o CEO da Microsoft.”
 
 ---
 
-###### 🔹 **7.3.3. Memória implícita e contextual**
+##🔹 **7.3.3. Memória implícita e contextual**
 
 Embora os LLMs não tenham memória permanente (a não ser que você implemente), modelos grandes conseguem **manter “memória de curto prazo” dentro do contexto da conversa**, lembrando:
 
@@ -1067,7 +1067,7 @@ Embora os LLMs não tenham memória permanente (a não ser que você implemente)
 
 ---
 
-###### 🔹 **7.3.4. Uso de ferramentas (Tool Use / Function Calling)**
+##🔹 **7.3.4. Uso de ferramentas (Tool Use / Function Calling)**
 
 Quando combinados com ferramentas externas, os LLMs conseguem **raciocinar sobre quando delegar tarefas a uma API ou função externa**. Isso é o que permite o uso de:
 
@@ -1100,7 +1100,7 @@ Quando combinados com ferramentas externas, os LLMs conseguem **raciocinar sobre
 
 #### ✅ **7.4. Limitações das LLMs: Alucinação, Contexto Limitado e Falta de Verdade Persistente**
 
-##### 🔹 **7.4.1. Alucinação (Hallucination)**
+#🔹 **7.4.1. Alucinação (Hallucination)**
 
 **Definição:** alucinação ocorre quando uma LLM **gera informações factualmente incorretas ou inventadas**, mesmo que pareçam confiáveis e bem estruturadas.
 
@@ -1124,7 +1124,7 @@ As LLMs **não consultam bancos de dados em tempo real**. Elas funcionam prevend
 
 ---
 
-##### 🔹 **7.4.2. Contexto Limitado (Janela de Atenção)**
+#🔹 **7.4.2. Contexto Limitado (Janela de Atenção)**
 
 As LLMs só conseguem operar dentro de uma **janela de contexto limitada** (ex: 4.096, 8.192 ou até 128.000 tokens, dependendo do modelo).
 
@@ -1147,7 +1147,7 @@ As LLMs só conseguem operar dentro de uma **janela de contexto limitada** (ex: 
 
 ---
 
-##### 🔹 **7.4.3. Falta de Verdade Persistente**
+#🔹 **7.4.3. Falta de Verdade Persistente**
 
 LLMs **não armazenam fatos de forma permanente ou confiável**. Elas não “sabem” o que é verdade — apenas **reproduzem padrões prováveis de linguagem**.
 
@@ -1172,7 +1172,7 @@ LLMs **não armazenam fatos de forma permanente ou confiável**. Elas não “sa
 
 ---
 
-##### 🔹 **7.4.4. Resumo das Limitações e Estratégias**
+#🔹 **7.4.4. Resumo das Limitações e Estratégias**
 
 | Limitação                   | Causa                               | Impacto                             | Mitigação                                    |
 | --------------------------- | ----------------------------------- | ----------------------------------- | -------------------------------------------- |
