@@ -1328,16 +1328,16 @@ A imagem enviada mostra a tela principal, que contém:
 
 📌 **Resultado esperado:**
 
-* Resposta direta, menos criativa, mais previsível.
+* Resposta mais criativa e variada.
+* Mais propensa a extrapolar ou alucinar.
 
-✅ Agora ajuste **Temperature** para **1.0**.
+✅ Agora ajuste **Temperature** para **2.0**.
 
 * Envie o mesmo prompt.
 
 📌 **Resultado esperado:**
 
-* Resposta mais criativa e variada.
-* Mais propensa a extrapolar ou alucinar.
+* Resposta direta, menos criativa, mais previsível.
 
 ✅ **Discussão:**
 
