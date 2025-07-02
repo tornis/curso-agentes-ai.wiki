@@ -1,3 +1,5 @@
+# Curso de AI Generativa, Agentes Inteligentes e RAG na Prática
+
 **Foco em CrewAI, Langflow, A2A Protocol, MCP Servers, LiteLLM e Langfuse**
 
 ![](attachment/ca7e60e6d5e830a3a207f30554e743cb.png)
