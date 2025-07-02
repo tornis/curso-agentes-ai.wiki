@@ -1234,10 +1234,10 @@ A imagem enviada mostra a tela principal, que contém:
 
 ✅ **8.2.4. PARAMETERS (direita):**
 
-* **Temperature:** controla criatividade vs. precisão.
+* **Temperature:** Controla a aleatoriedade: valores mais baixos resultam em conclusões menos aleatórias. À medida que a temperatura se aproxima de zero, o modelo se torna determinístico e repetitivo.
 
-  * Baixo (0–0.3): mais preciso e conservador.
-  * Alto (0.8–1.2): mais criativo, mas mais propenso a alucinar.
+  * Baixo (0–1): Menos aleatório.
+  * Alto (1–2): Mais aleatório.
 * **Max Completion Tokens:** tamanho máximo da resposta.
 * **Stream:** exibe tokens em tempo real.
 * **JSON Mode:** para saída estruturada.
