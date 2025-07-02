@@ -187,7 +187,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - **Amazon Titan**
     
 
-**🧩 Características:**
+🧩 **Características:**
 
 - Acesso via API (paga)
     
@@ -202,7 +202,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - Limitações quanto à personalização e fine-tuning
     
 
-**✅ Vantagens:**
+✅ **Vantagens:**
 
 - Prontos para uso, com alta performance
     
@@ -213,7 +213,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - Infraestrutura robusta (escalabilidade global)
     
 
-**❌ Desvantagens:**
+❌ **Desvantagens:**
 
 - Custo por uso (tokens, chamadas)
     
