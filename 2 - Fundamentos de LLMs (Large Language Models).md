@@ -248,8 +248,13 @@ Sou dono de uma padaria. Dê dicas para aumentar as vendas.
 ### **8.6. Dicas Finais para Uso do Playground Groq**
 
 ✅ **System**: define papel, tom e regras.
+
 ✅ **User**: comandos claros, instrutivos.
+
 ✅ **Temperature**: ajuste criatividade vs. precisão.
+
 ✅ **Max Completion Tokens**: controle tamanho da resposta.
+
 ✅ **Stream**: observe geração em tempo real.
+
 ✅ **JSON Mode**: use para integrações estruturadas.
