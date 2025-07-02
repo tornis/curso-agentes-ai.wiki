@@ -187,7 +187,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - **Amazon Titan**
     
 
-**🧩 Características:**
+🧩 **Características:**
 
 - Acesso via API (paga)
     
@@ -202,7 +202,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - Limitações quanto à personalização e fine-tuning
     
 
-##### ✅ Vantagens:
+✅ **Vantagens:**
 
 - Prontos para uso, com alta performance
     
@@ -213,7 +213,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 - Infraestrutura robusta (escalabilidade global)
     
 
-##### ❌ Desvantagens:
+❌ **Desvantagens:**
 
 - Custo por uso (tokens, chamadas)
     
@@ -226,7 +226,7 @@ São desenvolvidos por empresas privadas e **não têm seu código, pesos ou dad
 
 ---
 
-##### 🧠 **Modelos de Código Aberto (Open Source)**
+🧠 **Modelos de Código Aberto (Open Source)**
 
 São modelos cujo **código-fonte, pesos e licenças** são públicos. Eles podem ser baixados, executados localmente e até modificados. Exemplos:
 
@@ -237,7 +237,7 @@ São modelos cujo **código-fonte, pesos e licenças** são públicos. Eles pode
 - **OpenHermes / Orca / Zephyr** – Comunidade Hugging Face
 - **DeepSeek** - Chinesa
 
-##### 🧩 Características:
+**🧩 Características:**
 
 - Pesos disponíveis publicamente
     
@@ -248,7 +248,7 @@ São modelos cujo **código-fonte, pesos e licenças** são públicos. Eles pode
 - Flexibilidade na escolha de infraestrutura (ex: on-premises)
     
 
-##### ✅ Vantagens:
+** ✅ Vantagens: **
 
 - Controle total sobre o modelo e os dados
     
@@ -259,7 +259,7 @@ São modelos cujo **código-fonte, pesos e licenças** são públicos. Eles pode
 - Custo zero por uso (após o setup inicial)
     
 
-##### ❌ Desvantagens:
+** ❌ Desvantagens:**
 
 - Demanda conhecimento técnico para implantação
     
@@ -270,7 +270,7 @@ São modelos cujo **código-fonte, pesos e licenças** são públicos. Eles pode
 
 ---
 
-##### 📊 **Resumo Comparativo**
+📊 **Resumo Comparativo**
 
 | Aspecto      | Modelo Proprietário   | Modelo Open Source       |
 | ------------ | --------------------- | ------------------------ |
@@ -284,7 +284,7 @@ São modelos cujo **código-fonte, pesos e licenças** são públicos. Eles pode
 
 ---
 
-##### 💡 **Dica prática:**
+💡 **Dica prática:**
 
 Se seu projeto é sensível (jurídico, público, sigiloso), **opte por modelos open-source** ou Clouds que garantem o isolamento dos dados como a Azure, Google e Amazon. Se seu foco é produtividade rápida e sem infraestrutura, **use APIs de modelos proprietários** com cuidado e controle de tokens.
 
@@ -293,7 +293,7 @@ Se seu projeto é sensível (jurídico, público, sigiloso), **opte por modelos 
 
 #### ✅ **3.1. O que são Tokens e como funciona a Tokenização (BPE, WordPiece)**
 
-##### 🧠 **O que são Tokens?**
+🧠 **O que são Tokens?**
 
 Quando trabalhamos com LLMs, como GPT ou LLaMA, **os modelos não entendem palavras diretamente** — eles entendem **tokens**. Um token é **uma unidade mínima de texto** que pode ser:
 
@@ -305,7 +305,7 @@ Tokens são usados para **converter linguagem natural em números**, que é a ú
 
 ---
 
-##### 📦 **Por que usar tokens ao invés de palavras?**
+📦 **Por que usar tokens ao invés de palavras?**
 
 A linguagem natural é **ambígua e variável**. Palavras podem ser compostas, conjugadas ou derivadas. Por exemplo:
 
@@ -317,7 +317,7 @@ Por isso, os modelos dividem o texto em **tokens menores e reutilizáveis**. Ass
 
 ---
 
-##### 🧪 **Exemplo: “incrível” pode ser tokenizado como:**
+🧪 **Exemplo: “incrível” pode ser tokenizado como:**
 
 - “in”, “cri”, “vel”
 - Ou “incr”, “ível”
@@ -325,13 +325,13 @@ Por isso, os modelos dividem o texto em **tokens menores e reutilizáveis**. Ass
 
 ---
 
-#### ⚙️ **Algoritmos de Tokenização mais usados**
+⚙️ **Algoritmos de Tokenização mais usados**
 
-#🔹 **1. BPE – Byte Pair Encoding**
+🔹 **1. BPE – Byte Pair Encoding**
 
 **Byte Pair Encoding (BPE)** é um método que começa com **caracteres individuais** e combina os pares de caracteres mais frequentes em novos tokens. Repete esse processo até construir um vocabulário otimizado.
 
-#### 🧱 Exemplo:
+**🧱 Exemplo:**
 
 Texto original:  
 `low low lower lowest`
@@ -347,7 +347,7 @@ Muito usado em: **GPT-2, GPT-3, GPT-4, LLaMA**
 
 ---
 
-#🔹 **2. WordPiece**
+🔹 **2. WordPiece**
 
 O **WordPiece** foi criado pelo Google (usado no BERT) e é similar ao BPE, mas com foco em **maximizar a probabilidade estatística** dos pares que serão unidos.
 
@@ -362,7 +362,7 @@ Muito usado em: **BERT, DistilBERT, ALBERT**
 
 ---
 
-#### 📚 Comparativo: BPE vs. WordPiece
+**📚 Comparativo: BPE vs. WordPiece**
 
 |Critério|BPE|WordPiece|
 |---|---|---|
@@ -373,7 +373,7 @@ Muito usado em: **BERT, DistilBERT, ALBERT**
 
 ---
 
-#### 🧠 **Conclusão Didática**
+🧠 **Conclusão Didática**
 
 > Os tokens são a “moeda” com a qual as LLMs trabalham. Entender como a tokenização funciona ajuda a compreender **por que um modelo custa mais para processar textos grandes**, **por que ele pode cortar frases no meio** e **como otimizar prompts**.
 
@@ -384,11 +384,11 @@ Quando falamos que um modelo "entende" linguagem, o que realmente acontece é qu
 
 ---
 
-##### 📌 **O que são Embeddings?**
+📌 **O que são Embeddings?**
 
 Um **embedding** é uma **representação densa e vetorial de um token, palavra ou sentença**, onde cada item é transformado em um vetor de, por exemplo, 768, 1024 ou até 4096 dimensões.
 
-##### Exemplo simplificado:
+**Exemplo simplificado:**
 
 A palavra “gato” pode ser representada como:
 
@@ -401,7 +401,7 @@ Modelos diferentes produzem embeddings diferentes — mas o **objetivo é sempre
 
 ---
 
-##### 🧠 **Por que isso é importante?**
+🧠 **Por que isso é importante?**
 
 Com embeddings, o modelo consegue **comparar significados**, não apenas símbolos. Por exemplo:
 
@@ -414,7 +414,7 @@ Com embeddings, o modelo consegue **comparar significados**, não apenas símbol
 
 ---
 
-###### 🔍 **Analogia simples: mapa de significados**
+🔍 **Analogia simples: mapa de significados**
 
 Imagine um **mapa multidimensional invisível**, onde cada palavra ou frase é um ponto.  
 Palavras semelhantes estão próximas.  
@@ -424,7 +424,7 @@ Palavras diferentes estão distantes.
 
 ---
 
-###### 🧰 **Como são gerados na prática?**
+🧰 **Como são gerados na prática?**
 
 1. **Tokenização**: primeiro o texto é dividido em tokens.
 2. **Lookup**: cada token vira um vetor (usando uma matriz de embeddings aprendida no treinamento).
@@ -433,7 +433,7 @@ Palavras diferentes estão distantes.
 
 ---
 
-##### ✨ **Tipos de embeddings**
+✨ **Tipos de embeddings**
 
 |Tipo|Descrição|Exemplo de uso|
 |---|---|---|
@@ -444,7 +444,7 @@ Palavras diferentes estão distantes.
 
 ---
 
-##### 🎯 **Aplicações práticas**
+🎯 **Aplicações práticas**
 
 - **Busca semântica**: comparar uma pergunta com uma base vetorizada
 - **RAG (Retrieval-Augmented Generation)**: usar embeddings para trazer contexto relevante ao LLM
@@ -453,7 +453,7 @@ Palavras diferentes estão distantes.
 
 ---
 
-##### 📊 **Visualização (simplificada)**
+📊 **Visualização (simplificada)**
 
 
 "cachorro"   → [0.13, 0.55, -0.67, ..., 0.82]
@@ -465,7 +465,7 @@ Cachorro e gato estarão **mais próximos** no espaço vetorial do que avião.
 
 ---
 
-##### 💡 **Resumo didático:**
+💡 **Resumo didático:**
 
 > Embeddings são como **impressões digitais matemáticas** de palavras, frases e textos — e são a ponte entre **linguagem humana e compreensão computacional.**  
 > São fundamentais para tudo o que os LLMs fazem: gerar texto, comparar frases, responder perguntas e muito mais.
@@ -476,7 +476,7 @@ O RAG (_Retrieval-Augmented Generation_) é uma técnica poderosa que combina o 
 
 ---
 
-##### 📌 **Recapitulando: o que é vetorização?**
+📌 **Recapitulando: o que é vetorização?**
 
 Vetorização é o processo de **converter um texto (ex: uma frase, parágrafo ou documento)** em um **vetor numérico (embedding)** que representa o seu significado.
 
@@ -488,9 +488,9 @@ Esse vetor pode ser **armazenado em um banco de dados vetorial**, como o **Chrom
 
 ---
 
-##### 🔁 **Como funciona o RAG com embeddings?**
+🔁 **Como funciona o RAG com embeddings?**
 
-##### 🧭 Passo a passo simplificado:
+🧭 **Passo a passo simplificado:**
 
 1. **Usuário faz uma pergunta**:
     
@@ -515,7 +515,7 @@ Esse vetor pode ser **armazenado em um banco de dados vetorial**, como o **Chrom
 
 ---
 
-##### 🔍 **Por que embeddings são tão importantes no RAG?**
+🔍 **Por que embeddings são tão importantes no RAG?**
 
 - Permitem comparar **semântica**, e não apenas palavras-chave.
     
@@ -528,13 +528,13 @@ Sem embeddings, o sistema de RAG **não saberia identificar quais documentos sã
 
 ---
 
-##### 🧠 **Analogia didática**
+🧠 **Analogia didática**
 
 Imagine que cada documento da sua base é um “ponto” em um espaço gigante. Quando você faz uma pergunta, ela também vira um ponto. O sistema então busca **quais pontos estão mais próximos da pergunta** — ou seja, quais documentos têm significado semelhante.
 
 ---
 
-##### 🧪 **Exemplo prático**
+🧪 **Exemplo prático**
 
 **Base vetorial:**
 
@@ -553,7 +553,7 @@ Imagine que cada documento da sua base é um “ponto” em um espaço gigante. 
 
 ---
 
-##### 🧰 **Modelos populares para embeddings em RAG**
+🧰 **Modelos populares para embeddings em RAG**
 
 |Provedor|Modelo|Dimensão típica|
 |---|---|---|
@@ -564,7 +564,7 @@ Imagine que cada documento da sua base é um “ponto” em um espaço gigante. 
 
 ---
 
-##### 🧩 **Componentes de um pipeline RAG com embeddings**
+🧩 **Componentes de um pipeline RAG com embeddings**
 
 1. **Text Splitter**: divide textos em blocos (ex: 500 tokens)
 2. **Embedding Generator**: transforma cada bloco em vetor
@@ -574,7 +574,7 @@ Imagine que cada documento da sua base é um “ponto” em um espaço gigante. 
 
 ---
 
-##### 📌 **Resumo didático**
+📌 **Resumo didático**
 
 > A vetorização com embeddings é o **motor semântico do RAG**. Sem ela, o modelo LLM estaria “adivinhando” com base no seu próprio conhecimento treinado. Com ela, o modelo **responde com base em fatos e contexto real**, gerando mais confiança, rastreabilidade e controle sobre a geração.
 
@@ -612,7 +612,7 @@ Vamos detalhar os principais pontos:
 
 Esse é o coração da arquitetura. A **atenção** permite que o modelo observe **todas as palavras da frase ao mesmo tempo** e entenda **quais são mais importantes** para determinar o significado da palavra atual.
 
-##### Exemplo:
+** Exemplo:**
 
 Na frase:  
 **"O cachorro viu o gato porque ele estava no telhado."**
@@ -677,7 +677,7 @@ Para resolver isso, o modelo adiciona um vetor chamado **positional encoding** a
 
 ---
 
-#### 📌 **Resumo didático:**
+📌 **Resumo didático:**
 
 > O Transformer funciona como uma máquina de atenção contextual. Ele analisa **todas as palavras juntas**, atribui **importância para cada uma**, respeita a **posição na frase**, e **refina esse entendimento camada por camada** até gerar a próxima palavra ou resposta.
     
@@ -690,7 +690,7 @@ A **janela de contexto** (ou _context window_) é o número **máximo de tokens*
 
 Em outras palavras, é o **"campo de visão" do modelo**. Tudo o que estiver **dentro dessa janela** pode ser usado para entender e gerar a próxima palavra. O que estiver **fora dela é ignorado** — como se fosse esquecido.
 
-#### 📐 Exemplo prático:
+📐 **Exemplo prático:**
 
 Se o modelo tem uma janela de 4.000 tokens e você envia um PDF com 10.000 tokens, ele só conseguirá analisar os **últimos 4.000 tokens** da entrada (ou os primeiros, dependendo da implementação).
 
@@ -830,7 +830,7 @@ Exemplo:
 ✅ Depois: "Você é um assistente jurídico. Responda com base no conteúdo fornecido."
 ```
 
-##### ❗ **Cuidado com...**
+❗ **Cuidado com...**
 
 - **Perda de contexto:** se a conversa for muito longa e o início sair da janela, o modelo pode “esquecer” informações importantes.
     
@@ -839,7 +839,7 @@ Exemplo:
 
 ---
 
-#### 📌 **Resumo didático**
+📌 **Resumo didático**
 
 > A janela de contexto é como a **memória de trabalho** do modelo. Quanto maior, mais contexto ele pode considerar. Mas isso tem um custo — **em processamento, dinheiro e tempo.** Por isso, é essencial **gerenciar bem o que será enviado** ao modelo, especialmente em sistemas RAG, chatbots e fluxos de automação.
     
