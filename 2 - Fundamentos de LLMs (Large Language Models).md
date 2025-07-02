@@ -583,7 +583,8 @@ Imagine que cada documento da sua base é um “ponto” em um espaço gigante. 
 ### 4. **Transformers: arquitetura base das LLMs**
 
 O Transformer é a **arquitetura revolucionária** que tornou possível o desenvolvimento dos modelos de linguagem modernos, como GPT, BERT, LLaMA e Mistral. Criado em 2017 por pesquisadores da Google no famoso artigo **“Attention is All You Need”**, ele superou as redes recorrentes (RNNs e LSTMs) em tarefas de linguagem natural ao permitir o **processamento paralelo de sequências de texto** e capturar **relações complexas entre palavras**, independentemente da distância entre elas.
-###### *Referências: https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf*
+
+*Referências: https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf*
 
 ---
 
@@ -929,7 +930,7 @@ As LLMs não funcionam com _IFs, loops ou classes_ como um programa tradicional.
 
 Isso é o que chamamos de **programação natural**: usar instruções em português ou inglês para guiar **ações, formatos, lógica e controle de fluxo** dentro da geração de texto.
 
-###### 💬 **Exemplo simples**
+💬 **Exemplo simples**
 ```
 "Você é um consultor financeiro. Quando o usuário perguntar sobre investimentos, responda com 3 opções. Se for sobre dívidas, responda com dicas de economia. Use linguagem simples."
 ```
@@ -1028,7 +1029,7 @@ O termo foi popularizado em 2022 por pesquisas como _“Emergent Abilities of La
 
 ---
 
-##🔹 **7.3.1. Raciocínio passo a passo (chain-of-thought)**
+###### **7.3.1. Raciocínio passo a passo (chain-of-thought)**
 
 Modelos grandes conseguem **raciocinar em etapas**, mesmo que não tenham sido treinados especificamente para isso.
 
@@ -1043,7 +1044,7 @@ Resposta: 6.
 
 ---
 
-##🔹 **7.3.2. Compreensão contextual avançada**
+###### **7.3.2. Compreensão contextual avançada**
 
 Modelos maiores começam a entender **referências, ironias, pronomes ambíguos, mudanças de assunto**, mesmo que a linguagem esteja cheia de ruídos ou informalidades.
 
@@ -1056,7 +1057,7 @@ LLM: “Sim, Satya Nadella ainda é o CEO da Microsoft.”
 
 ---
 
-##🔹 **7.3.3. Memória implícita e contextual**
+###### **7.3.3. Memória implícita e contextual**
 
 Embora os LLMs não tenham memória permanente (a não ser que você implemente), modelos grandes conseguem **manter “memória de curto prazo” dentro do contexto da conversa**, lembrando:
 
@@ -1067,7 +1068,7 @@ Embora os LLMs não tenham memória permanente (a não ser que você implemente)
 
 ---
 
-##🔹 **7.3.4. Uso de ferramentas (Tool Use / Function Calling)**
+######  **7.3.4. Uso de ferramentas (Tool Use / Function Calling)**
 
 Quando combinados com ferramentas externas, os LLMs conseguem **raciocinar sobre quando delegar tarefas a uma API ou função externa**. Isso é o que permite o uso de:
 
@@ -1079,7 +1080,7 @@ Quando combinados com ferramentas externas, os LLMs conseguem **raciocinar sobre
 
 > Essa habilidade emergente viabiliza **agentes inteligentes** como o CrewAI, LangChain Agents e AutoGPT.
 
-###### 🧠 **7.5.5. Resumo de Capacidades Emergentes por Faixa de Parâmetros**
+###### 🧠 **7.3.5. Resumo de Capacidades Emergentes por Faixa de Parâmetros**
 
 |Capacidade|Modelos Pequenos (≤ 1B)|Médios (1B–7B)|Grandes (7B–65B+)|
 |---|---|---|---|
@@ -1100,22 +1101,22 @@ Quando combinados com ferramentas externas, os LLMs conseguem **raciocinar sobre
 
 #### ✅ **7.4. Limitações das LLMs: Alucinação, Contexto Limitado e Falta de Verdade Persistente**
 
-#🔹 **7.4.1. Alucinação (Hallucination)**
+###### **7.4.1. Alucinação (Hallucination)**
 
 **Definição:** alucinação ocorre quando uma LLM **gera informações factualmente incorretas ou inventadas**, mesmo que pareçam confiáveis e bem estruturadas.
 
-###### 🧠 Por que isso acontece?
+🧠 **Por que isso acontece?**
 
 As LLMs **não consultam bancos de dados em tempo real**. Elas funcionam prevendo qual sequência de palavras parece mais provável, com base no treinamento — e não validando fatos.
 
-###### 📌 Exemplos comuns:
+📌 **Exemplos comuns:**
 
 - "Segundo a lei 13.999 de 2022..." (lei fictícia)
 - "O artigo da Harvard Review de 2018 afirma que..." (fonte inexistente)
 - Criar nomes, links, autores, datas ou comandos que parecem reais, mas não existem.
     
 
-###### ✅ Como mitigar:
+✅ **Como mitigar:**
 
 - Usar **RAG** (para embasar a resposta em dados reais)
 - Adicionar validações automáticas (verificação de fonte)
@@ -1124,21 +1125,21 @@ As LLMs **não consultam bancos de dados em tempo real**. Elas funcionam prevend
 
 ---
 
-#🔹 **7.4.2. Contexto Limitado (Janela de Atenção)**
+###### **7.4.2. Contexto Limitado (Janela de Atenção)**
 
 As LLMs só conseguem operar dentro de uma **janela de contexto limitada** (ex: 4.096, 8.192 ou até 128.000 tokens, dependendo do modelo).
 
-#### Consequências:
+** Consequências:**
 
 - Perda de detalhes importantes em conversas longas
 - Incoerência em respostas após muitas interações
 - Esquecimento de instruções passadas
 
-##### Exemplo:
+**Exemplo:**
 
 > Se o início da conversa saiu da janela de atenção, o modelo pode responder algo incoerente, como repetir perguntas ou ignorar o que já foi dito.
 
-###### ✅ Como mitigar:
+✅ **Como mitigar:**
 
 - Implementar **memória externa (long-term memory)** com embeddings
 - Usar **resumos automáticos** do histórico da conversa
@@ -1147,23 +1148,23 @@ As LLMs só conseguem operar dentro de uma **janela de contexto limitada** (ex: 
 
 ---
 
-#🔹 **7.4.3. Falta de Verdade Persistente**
+###### **7.4.3. Falta de Verdade Persistente**
 
 LLMs **não armazenam fatos de forma permanente ou confiável**. Elas não “sabem” o que é verdade — apenas **reproduzem padrões prováveis de linguagem**.
 
-##### Características:
+**Características:**
 
 - Contradições entre respostas da mesma sessão
 - Falta de consistência em perguntas repetidas
 - Respostas diferentes com o mesmo prompt, dependendo do estado do modelo ou da temperatura
 
-##### Exemplo:
+**Exemplo:**
 
 `Pergunta: “Qual é a capital da Bolívia?” Resposta A: “La Paz” Resposta B: “Sucre”`
 
 → Ambas são parcialmente corretas, mas a LLM pode não saber **qual é a resposta institucional esperada**.
 
-##### ✅ Como mitigar:
+**✅ Como mitigar:**
 
 - Integrar com fontes externas via RAG ou APIs oficiais
 - Adicionar validação pós-processamento
@@ -1172,7 +1173,7 @@ LLMs **não armazenam fatos de forma permanente ou confiável**. Elas não “sa
 
 ---
 
-#🔹 **7.4.4. Resumo das Limitações e Estratégias**
+######  **7.4.4. Resumo das Limitações e Estratégias**
 
 | Limitação                   | Causa                               | Impacto                             | Mitigação                                    |
 | --------------------------- | ----------------------------------- | ----------------------------------- | -------------------------------------------- |
