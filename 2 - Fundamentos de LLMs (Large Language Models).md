@@ -1328,8 +1328,8 @@ A imagem enviada mostra a tela principal, que contém:
 
 📌 **Resultado esperado:**
 
-* Resposta mais criativa e variada.
-* Mais propensa a extrapolar ou alucinar.
+* Resposta mais precisa.
+* Menos propensa a extrapolar ou alucinar.
 
 ✅ Agora ajuste **Temperature** para **2.0**.
 
@@ -1337,7 +1337,7 @@ A imagem enviada mostra a tela principal, que contém:
 
 📌 **Resultado esperado:**
 
-* Resposta direta, menos criativa, mais previsível.
+* Resposta direta, menos criativa, mais previsível podendo alucinar.
 
 ✅ **Discussão:**
 
@@ -1435,10 +1435,15 @@ Sou dono de uma padaria. Dê dicas para aumentar as vendas.
 ### **8.6. Dicas Finais para Uso do Playground Groq**
 
 ✅ **System**: define papel, tom e regras.
+
 ✅ **User**: comandos claros, instrutivos.
+
 ✅ **Temperature**: ajuste criatividade vs. precisão.
+
 ✅ **Max Completion Tokens**: controle tamanho da resposta.
+
 ✅ **Stream**: observe geração em tempo real.
+
 ✅ **JSON Mode**: use para integrações estruturadas.
 
 
