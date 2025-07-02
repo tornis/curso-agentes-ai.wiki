@@ -1188,16 +1188,6 @@ LLMs **não armazenam fatos de forma permanente ou confiável**. Elas não “sa
 > LLMs são poderosas na **fluência linguística**, mas frágeis quando se trata de **verdade, memória e precisão factual**.  
 > É papel de quem constrói soluções com LLMs **entender essas limitações e usar técnicas como RAG, resumos, compressão e validações externas para reduzir riscos**.
     
-- Questões éticas e uso responsável
-    
-
-Ótimo! Vamos enumerar o **laboratório prático com o Playground do Groq** iniciando a partir do **8.0**, de forma organizada para você usar em material didático ou aula.
-
----
-
-Excelente! Vamos incluir **logo no início do laboratório** a explicação clara sobre a **necessidade de criar uma conta gratuita no Groq Cloud** para acesso ao playground **[https://console.groq.com/playground](https://console.groq.com/playground)**, e ajustar todo o roteiro para refletir isso de forma didática e orientada.
-
-Segue o **laboratório ajustado, numerado a partir do 8, já pronto para uso em aula ou em apostila**:
 
 ---
 
