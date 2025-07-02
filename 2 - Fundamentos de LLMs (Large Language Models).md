@@ -1236,8 +1236,8 @@ A imagem enviada mostra a tela principal, que contém:
 
 * **Temperature:** Controla a aleatoriedade: valores mais baixos resultam em conclusões menos aleatórias. À medida que a temperatura se aproxima de zero, o modelo se torna determinístico e repetitivo.
 
-  * Baixo (0–1): Menos aleatório.
-  * Alto (1–2): Mais aleatório.
+  * Baixo (0–1): Menos aleatório e mais preciso.
+  * Alto (1–2): Mais aleatório e menos preciso.
 * **Max Completion Tokens:** tamanho máximo da resposta.
 * **Stream:** exibe tokens em tempo real.
 * **JSON Mode:** para saída estruturada.
