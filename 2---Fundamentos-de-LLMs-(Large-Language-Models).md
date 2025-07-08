@@ -171,14 +171,105 @@ response = client.chat.completions.create(
 
 ---
 
+Excelente! Vou reescrever o **item 2.2.8. Exercício sugerido** **totalmente adaptado para quem vai usar o playground da OpenAI**, sem exemplo de **código** ou **JSON**, mas com **orientações textuais claras** e **foco prático**.
+
+Segue a versão formatada em **Markdown**, para o eBook:
+
+---
+
 ### 2.2.8. Exercício sugerido
 
 **Tempo estimado:** 10–15 minutos
 
-1. Escreva um system prompt claro para um assistente jurídico.
-2. Crie 3 mensagens de histórico com perguntas e respostas.
-3. Modele a entrada final para enviar ao LLM.
-4. Analise como mudaria a resposta se retirasse o histórico.
+#### 2.2.8.1. Proposta de atividade
+
+Neste exercício, você vai aprender **como o histórico de conversa (contexto) influencia a resposta de um LLM**.
+
+O objetivo é **criar um cenário de atendimento técnico**, definir o **papel do assistente**, montar **um histórico de conversas** e ver **como isso muda as respostas**.
+
+---
+
+#### 2.2.8.2. Tema sugerido
+
+**Tema:** *Assistente técnico para suporte em TI corporativo*
+
+> Imagine que você está treinando um assistente para resolver dúvidas de funcionários sobre problemas comuns de TI, como redefinição de senha, acesso a VPN ou dúvidas sobre políticas de software.
+
+---
+
+#### 2.2.8.3. Passo a passo para usar no Playground da OpenAI
+
+**1️⃣ Defina o “System” (Instrução para o modelo):**
+
+No campo de *system instructions* do playground, escreva algo como:
+
+> Você é um assistente técnico especializado em suporte de TI corporativo. Responda de forma educada, clara e com instruções passo a passo sempre que necessário.
+
+---
+
+**2️⃣ Crie um histórico de mensagens simuladas**
+
+Digite manualmente no campo de chat (um de cada vez):
+
+* **User:** Como redefinir minha senha de email?
+* **Assistant:** Para redefinir sua senha corporativa, acesse o portal de TI, clique em “Esqueci minha senha” e siga as instruções.
+* **User:** Não consigo acessar a VPN. O que faço?
+* **Assistant:** Verifique se sua conexão com a internet está estável. Depois, abra o aplicativo VPN, insira suas credenciais e clique em conectar. Caso continue com problemas, abra um chamado com o suporte.
+* **User:** Posso instalar software por conta própria?
+* **Assistant:** Por segurança, a instalação de software é restrita. Solicite autorização ao setor de TI antes de instalar qualquer programa.
+
+---
+
+**3️⃣ Envie a pergunta final para o modelo**
+
+Adicione no chat:
+
+* **User:** Preciso liberar acesso ao Google Drive para minha equipe. Como faço?
+
+✅ Observe a resposta do assistente.
+
+---
+
+**4️⃣ Analise o resultado**
+
+Perguntas para se fazer:
+
+* A resposta manteve **o mesmo tom e estilo** das anteriores?
+* O assistente seguiu **as instruções do system prompt**?
+* Alguma parte da resposta se beneficiou do histórico anterior?
+
+---
+
+**5️⃣ Teste sem histórico**
+
+* Abra uma nova sessão no playground.
+* Defina novamente o mesmo *system prompt*.
+* Digite **somente** a pergunta final:
+
+> Preciso liberar acesso ao Google Drive para minha equipe. Como faço?
+
+✅ Compare a resposta com a anterior.
+
+---
+
+#### 2.2.8.4. Analisando o impacto
+
+> 💡 **Reflexão:** O histórico de conversas cria **contexto** que ajuda o modelo a manter **consistência, tom e relevância**.
+>
+> Em aplicações reais, saber controlar esse histórico é essencial para garantir **qualidade, personalização e alinhamento** nas respostas.
+
+---
+
+**✅ Resultado esperado do exercício:**
+
+* Com histórico → Resposta mais alinhada ao tom anterior, possivelmente mais completa e consistente.
+* Sem histórico → Resposta isolada, com menos pistas sobre o tom ou política da empresa.
+
+---
+
+> **Conclusão:** Esse exercício mostra na prática **a importância de projetar bons fluxos de contexto** para obter resultados profissionais ao integrar LLMs em aplicações reais.
+
+---
 
 > **Objetivo:** Entender o impacto real do **contexto** na qualidade da resposta.
 
