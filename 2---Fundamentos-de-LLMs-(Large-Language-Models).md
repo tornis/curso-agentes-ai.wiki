@@ -6,11 +6,21 @@
 
 Este módulo terá **2 horas de conteúdo total**, dividido em 5 tópicos:
 
+Perfeito! Vamos **ajustar a seção de sumário do Módulo 1** conforme você solicitou, mantendo todo o resto intacto.
+
+Segue o trecho atualizado em **Markdown**, para substituição **apenas da parte 2.1 (Sumário do Módulo)**:
+
+---
+
+## 2.1. Sumário do Módulo
+
+Este módulo terá **2 horas de conteúdo total**, dividido em 5 tópicos:
+
 1. **Como funcionam as LLMs: cliente → contexto → modelo** *(20 min)*
-2. Prompt Engineering: técnicas, padrões e exemplos *(20 min)*
-3. Conceito de Agentes Inteligentes: loops, memória, ferramentas *(20 min)*
-4. Arquitetura geral de um agente com RAG *(30 min)*
-5. Boas práticas e limitações: segurança, custos e controle *(30 min)*
+2. **Memória de curto e longo prazo em fluxos com LLMs** *(20 min)*
+3. **Casos de uso reais: copilotos, atendimento, automações inteligentes** *(20 min)*
+4. **Arquiteturas de agentes: autônomos, reativos, deliberativos, multiagente coordenado** *(20 min)*
+5. **Exercício prático: identificação de padrões arquiteturais em soluções reais (CrewAI, copilotos etc.)** *(30 min)*
 
 ---
 
