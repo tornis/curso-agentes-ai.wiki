@@ -855,3 +855,328 @@ Projetar agentes **não é apenas chamar um LLM**, mas **organizar memória, rac
 
 ---
 
+
+## 2.6. Tópico 5 – Laboratório: Explorando o ChatGPT (GPT-4o, Imagem, Voz, Canvas e Prompt Tips)
+
+### 2.6.1. Introdução
+
+Neste laboratório, vamos **usar o próprio ChatGPT como ambiente de treino**.
+
+Você aprenderá **como explorar e configurar o ChatGPT** para aproveitar:
+
+* O modelo **GPT-4o** com multimodalidade.
+* Uso de **voz** e **imagens**.
+* As capacidades avançadas de **raciocínio (modelo o3)**.
+* **Interface e recursos** do ChatGPT (inclusive o **Canvas**).
+* **Dicas de Prompt Engineering** para melhores resultados.
+
+Cada seção terá **explicação + passo a passo para praticar direto no ChatGPT.**
+
+---
+
+### 2.6.2. GPT-4o & Multimodality
+
+#### 2.6.2.1. O que é o GPT-4o?
+
+* **GPT-4o** é o modelo multimodal mais avançado do ChatGPT (OpenAI).
+* Suporta **texto, imagem, áudio e até vídeo em alguns planos**.
+* Permite interações **naturais** com **entrada e saída de voz**.
+* Tem **respostas mais rápidas e contexto maior** que o GPT-4 clássico.
+
+---
+
+#### 2.6.2.2. Exercício prático no ChatGPT
+
+✅ Abra o ChatGPT e selecione **GPT-4o** como modelo.
+✅ Envie um prompt perguntando:
+
+```
+Explique com exemplos como você consegue entender imagens, áudios e texto em um mesmo chat.
+```
+
+✅ Observe a resposta multimodal.
+✅ Pergunte:
+
+```
+Liste casos de uso práticos para multimodalidade em empresas.
+```
+
+✅ Reflita: **Quais desses casos você aplicaria no seu contexto?**
+
+---
+
+### 2.6.3. Uso de voz e geração de imagem
+
+#### 2.6.3.1. Uso de voz
+
+* ChatGPT (app móvel) permite **falar e ouvir as respostas em voz.**
+* Útil para **acessibilidade, brainstorms e prototipagem rápida.**
+
+✅ Exercício:
+
+1. No app móvel, clique no ícone de microfone.
+2. Pergunte em voz alta:
+
+```
+Como eu crio um fluxo de atendimento automatizado para WhatsApp?
+```
+
+3. Espere a resposta falada.
+4. Use a função para **corrigir ou refinar a pergunta por voz.**
+
+---
+
+#### 2.6.3.2. Geração de imagem
+
+* GPT-4o pode **gerar imagens** em chats habilitados (DALL-E integrado).
+* Útil para **mockups, ilustrações, protótipos rápidos.**
+
+✅ Exercício:
+
+1. Peça:
+
+```
+Crie uma imagem de um assistente virtual atendendo clientes em um balcão futurista.
+```
+
+2. Analise o resultado.
+3. Experimente variar o prompt:
+
+```
+Mostre em estilo minimalista, preto e branco.
+```
+---
+
+### 2.6.4. O modelo o3 de raciocínio e suas capacidades
+
+#### 2.6.4.1. O que é o modelo o3?
+
+* Variante avançada de GPT-4.
+* Focado em **raciocínio estruturado e cadeia de pensamento.**
+* Melhor para **tutoriais passo a passo, análises complexas, planejamento.**
+
+---
+
+#### 2.6.4.2. Exercício prático
+
+✅ Selecione **o3 (ou GPT-4o se não tiver o3 separado disponível)**.
+✅ Pergunte:
+
+```
+Me ajude a planejar um chatbot para atendimento ao cliente em 5 etapas lógicas.
+```
+
+✅ Observe como o modelo **estrutura o plano passo a passo.**
+✅ Refaça com:
+
+```
+Liste prós e contras de usar agentes inteligentes em automação de vendas.
+```
+
+✅ Note a **clareza de argumentação.**
+
+---
+
+### 2.6.5. Interface do ChatGPT e suas funcionalidades
+
+#### 2.6.5.1. Exploração guiada
+
+✅ Abra o ChatGPT (Web ou App).
+✅ Identifique:
+
+* Área de entrada de texto.
+* Histórico de chats salvos.
+* Barra lateral com **modelos disponíveis**.
+* Botão de upload de **imagens** (onde habilitado).
+* Controle de **voz**.
+* Acesso às **Custom Instructions / Preferências**.
+
+---
+
+#### 2.6.5.2. Exercício
+
+✅ No canto superior, abra **Settings** ou **Configurações**.
+✅ Ative/Verifique:
+
+* **History & Training** (opcional, para manter conversas).
+* **Voice conversations**.
+* **DALL-E / Imagens** (planos suportados).
+  ✅ Personalize as **Custom Instructions**:
+
+```
+- O que você gostaria que eu soubesse sobre você para dar melhores respostas?
+- Como você gostaria que eu respondesse?
+```
+
+✅ Responda algo relacionado ao seu trabalho ou estudo.
+
+---
+
+
+### 2.6.6. O uso do Canvas no ChatGPT
+
+#### 2.6.6.1. O que é o Canvas?
+
+* O **Canvas** é uma **área visual integrada ao ChatGPT** que permite **organizar, planejar e desenvolver ideias** com auxílio direto da IA.
+* Funciona **lado a lado** com o chat tradicional.
+* Você pode criar **blocos de texto, imagens geradas pela IA, links, documentos e anotações**, tudo no mesmo espaço.
+* É **multimodal**: combina texto, imagem, organização espacial e geração assistida.
+* Ideal para **brainstorming, planejamento de projetos, prototipagem de fluxos de conteúdo e criação de briefings visuais**.
+
+---
+
+#### 2.6.6.2. Aplicações práticas
+
+✅ Exemplos reais de uso no Canvas:
+
+* Planejar um **roteiro de campanha de marketing**.
+* Organizar **tópicos de um eBook** com seções e subtítulos.
+* Fazer **brainstorm de produtos** com imagens geradas pela IA.
+* Montar um **briefing para design** com textos e imagens lado a lado.
+* Elaborar **fluxos de atendimento ou processos** de forma estruturada.
+
+---
+
+#### 2.6.6.3. Exercício prático no ChatGPT
+
+> **Objetivo:** Usar o Canvas para planejar um projeto real ou fictício.
+
+✅ Abra o **ChatGPT com Canvas habilitado** (em planos e regiões onde está disponível).
+
+**Passo a passo:**
+
+1️⃣ Clique em **"Open Canvas"** ou no botão de acesso ao lado da conversa.
+2️⃣ Nomeie seu Canvas:
+
+```
+Plano de Automação com IA para Atendimento ao Cliente
+```
+
+3️⃣ Crie **blocos de texto** para os principais elementos:
+
+* Objetivo geral
+* Público-alvo
+* Etapas do processo
+* Ferramentas sugeridas
+* Métricas de sucesso
+
+4️⃣ Para cada bloco, clique em **"Ask AI"** ou peça no chat:
+
+```
+Sugira ideias para este bloco.
+```
+
+5️⃣ Se desejar, **adicione imagens** geradas pela IA:
+
+* Solicite no chat:
+
+```
+Crie uma imagem conceitual de um assistente virtual atendendo clientes em um cenário corporativo moderno.
+```
+
+* Adicione ao Canvas arrastando ou clicando.
+
+6️⃣ Organize os blocos **espacialmente** no Canvas:
+
+* Arraste para agrupar por tema.
+* Use cores ou marcadores, se disponíveis, para diferenciar áreas.
+
+7️⃣ Refine com a IA:
+
+* Clique em qualquer bloco e peça:
+
+```
+Melhore este texto com mais detalhes.
+```
+
+* Ou:
+
+```
+Resuma este bloco para apresentação executiva.
+```
+
+---
+
+#### 2.6.6.4. Resultado esperado
+
+✅ Ao final do exercício, você terá um **quadro visual organizado**, com:
+
+* Ideias estruturadas.
+* Textos gerados e refinados pela IA.
+* Imagens que ilustram o conceito.
+* Um plano inicial **pronto para compartilhar, discutir ou evoluir.**
+
+---
+
+#### 2.6.6.5. Dica Pro
+
+> **Integração com chat:** Use o chat **ao lado do Canvas** para gerar, refinar ou revisar conteúdos sem perder contexto.
+
+✅ Combine **texto gerado, imagem, links e referências** no mesmo espaço.
+✅ Use para colaborar com colegas ou apresentar ideias de forma mais visual.
+
+---
+
+### 2.6.6.6. Conclusão
+
+> O **Canvas** no ChatGPT é **um novo jeito de co-criar com IA**, combinando **texto, imagem e layout visual**.
+
+Ele transforma o chat em um **ambiente de prototipagem**, **planejamento** e **brainstorming profissional**, que **vai muito além de apenas responder perguntas.**
+
+
+---
+
+### 2.6.7. Prompt Tips
+
+#### 2.6.7.1. Dicas para melhorar seus prompts
+
+✅ Seja **específico**:
+
+> "Me dê 3 ideias de slogan para uma empresa de TI" é melhor que "me dê um slogan".
+
+✅ Use **roles**:
+
+> "Aja como um consultor de segurança da informação..."
+
+✅ Especifique **formato de saída**:
+
+> "Responda em tópicos numerados."
+
+✅ Peça **exemplos concretos**:
+
+> "Mostre um exemplo de email para prospecção."
+
+✅ Defina **contexto**:
+
+> "Para um público de gerentes de projetos em empresas pequenas."
+
+---
+
+#### 2.6.7.2. Exercício prático
+
+✅ No ChatGPT, experimente pedir:
+
+```
+Aja como um especialista em IA. Me ajude a criar um prompt para obter um resumo executivo sobre IA Generativa.
+```
+
+✅ Depois ajuste:
+
+```
+Agora refine o prompt para focar em aplicações em RH.
+```
+
+✅ Observe a diferença.
+
+---
+
+### 2.6.8. Conclusão do tópico
+
+> **Mensagem-chave:** ChatGPT não é só para texto simples.
+> Usar **GPT-4o, imagens, voz, raciocínio estruturado e Canvas** transforma-o em **uma verdadeira plataforma de prototipagem e automação inteligente.**
+
+**✅ Use, teste, experimente – é o melhor caminho para dominar essas ferramentas na prática.**
+
+---
+
+
