@@ -475,6 +475,9 @@ Entender e **diferenciar memória de curto e longo prazo** é essencial para cri
 
 ## 2.4. Tópico 3 – Casos de uso reais: copilotos, atendimento, automações inteligentes
 
+![image](https://github.com/user-attachments/assets/da6b1aec-9616-4e39-a4ba-00c937264cdb)
+
+
 ### 2.4.1. Introdução
 
 Agora que já entendemos **como funciona o ciclo Cliente → Contexto → Modelo** e **como gerenciar memória**, vamos ver **aplicações reais**.
