@@ -642,6 +642,8 @@ Basta entender os **casos de uso certos**, escolher **as ferramentas adequadas**
 
 ## 2.5. Tópico 4 – Arquiteturas de agentes: autônomos, reativos, deliberativos, multiagente coordenado
 
+![image](https://github.com/user-attachments/assets/711983ee-7b0b-4344-9e1d-112f57f66e03)
+
 ### 2.5.1. Introdução
 
 Nos tópicos anteriores, vimos **como LLMs funcionam**, **como gerenciar memória** e **casos de uso reais** como copilotos, atendimento e automações inteligentes.
