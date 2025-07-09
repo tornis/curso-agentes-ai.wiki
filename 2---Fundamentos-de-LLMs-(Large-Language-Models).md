@@ -437,10 +437,15 @@ Usuário → Histórico recente (curto prazo) → Busca em memória longa → Mo
 ### 2.3.7. Boas práticas
 
 ✅ Resumir histórico antigo para economizar tokens.
+
 ✅ Armazenar fatos importantes para consulta futura.
+
 ✅ Usar embeddings para buscas inteligentes (RAG).
+
 ✅ Definir claramente o que é **“memória relevante”** para cada caso.
+
 ✅ Monitorar custos e latência ao aumentar o contexto.
+
 
 ---
 
