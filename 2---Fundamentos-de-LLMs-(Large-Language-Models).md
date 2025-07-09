@@ -836,8 +836,11 @@ Cada arquitetura tem **níveis diferentes de complexidade, memória e planejamen
 > **Objetivo:** Esboçar uma arquitetura para um caso real.
 
 ✅ Escolha um caso de uso (atendimento, vendas, suporte técnico, onboarding, geração de relatórios).
+
 ✅ Defina se ele é melhor resolvido com **arquitetura reativa, deliberativa, autônoma ou multiagente**.
+
 ✅ Escreva em 3–5 frases como essa arquitetura funcionaria na prática.
+
 ✅ (Opcional) Escolha ferramentas que você usaria para construir esse agente.
 
 ---
@@ -850,4 +853,3 @@ Projetar agentes **não é apenas chamar um LLM**, mas **organizar memória, rac
 
 ---
 
-**✅ Gostaria de manter assim ou fazer ajustes antes de seguirmos para o próximo tópico?**
