@@ -640,6 +640,214 @@ Basta entender os **casos de uso certos**, escolher **as ferramentas adequadas**
 
 ---
 
-**✅ Está bom para o eBook assim? Quer algum ajuste ou partimos para o próximo tópico?**
+## 2.5. Tópico 4 – Arquiteturas de agentes: autônomos, reativos, deliberativos, multiagente coordenado
 
+### 2.5.1. Introdução
 
+Nos tópicos anteriores, vimos **como LLMs funcionam**, **como gerenciar memória** e **casos de uso reais** como copilotos, atendimento e automações inteligentes.
+
+Agora vamos dar **um passo além**: entender **como projetar agentes inteligentes** com diferentes **arquiteturas**.
+
+Isso é essencial para sair do “prompt único” e criar **sistemas robustos**, **escaláveis** e **personalizáveis**.
+
+---
+
+> **Definição geral:**
+> Um **agente inteligente** é um sistema que **percebe o ambiente**, **decide o que fazer** e **executa ações** para alcançar objetivos.
+
+---
+
+### 2.5.2. Visão geral das arquiteturas de agentes
+
+Vamos explorar **quatro tipos principais**:
+
+1. **Agentes Autônomos**
+2. **Agentes Reativos**
+3. **Agentes Deliberativos**
+4. **Arquiteturas Multiagente Coordenadas**
+
+Cada arquitetura tem **níveis diferentes de complexidade, memória e planejamento**, sendo mais ou menos adequada para determinados **casos de uso**.
+
+---
+
+### 2.5.3. Agentes Autônomos
+
+#### 2.5.3.1. Conceito
+
+* Agentes que **tomam decisões sozinhos** a partir de objetivos definidos.
+* Podem operar **sem supervisão humana direta**.
+* Usam **regras, modelos ou LLMs** para agir de forma independente.
+
+---
+
+#### 2.5.3.2. Aplicabilidade
+
+✅ Ideal para tarefas que precisam rodar **sem intervenção**:
+
+* Extração periódica de dados.
+* Monitoramento automático.
+* Geração de relatórios em horários pré-definidos.
+
+---
+
+#### 2.5.3.3. Exemplo ligado ao tema anterior
+
+* **Copiloto agendado:** Um agente que gera **sumários automáticos de reuniões** toda sexta-feira.
+* **Automação inteligente:** Extrai dados de emails e os salva em um sistema corporativo sem ação manual.
+
+---
+
+#### 2.5.3.4. Ferramentas sugeridas
+
+* **CrewAI (autonomous agent configs)**
+* **LangChain Agents com planners e executors**
+
+---
+
+### 2.5.4. Agentes Reativos
+
+#### 2.5.4.1. Conceito
+
+* Agentes que **respondem a estímulos do ambiente em tempo real**, sem planejamento complexo.
+* Simples, rápidos, geralmente **baseados em regras ou consultas diretas a LLMs**.
+* Não “planejam” longamente — apenas **reagem** ao input.
+
+---
+
+#### 2.5.4.2. Aplicabilidade
+
+✅ Ideal para:
+
+* **Chatbots de FAQ** com respostas diretas.
+* Respostas rápidas e contextuais sem memória elaborada.
+* Atendimento inicial para **triagem de problemas**.
+
+---
+
+#### 2.5.4.3. Exemplo ligado ao tema anterior
+
+* **Chat de suporte:** Responde perguntas comuns sem memória complexa.
+* **Bot de atendimento:** Encaminha clientes para o departamento certo com base em poucas perguntas.
+
+---
+
+#### 2.5.4.4. Ferramentas sugeridas
+
+* **LangFlow (fluxos simples de chat)**
+* **Rasa (respostas baseadas em intents)**
+
+---
+
+### 2.5.5. Agentes Deliberativos
+
+#### 2.5.5.1. Conceito
+
+* Agentes que **modelam o mundo**, **planejam ações** e **executam com estratégia**.
+* Usam raciocínio mais complexo — “pensar antes de agir”.
+* Capazes de **analisar contexto**, **memória**, **objetivos de longo prazo**.
+
+---
+
+#### 2.5.5.2. Aplicabilidade
+
+✅ Ideal para:
+
+* **Assistentes de vendas:** Avaliam histórico do cliente, sugerem estratégias.
+* **Copilotos corporativos:** Comparam múltiplas fontes de dados antes de responder.
+* **Automação com etapas condicionais:** Planejam melhor caminho em fluxos.
+
+---
+
+#### 2.5.5.3. Exemplo ligado ao tema anterior
+
+* **Agente de onboarding:** Pergunta sobre perfil do novo funcionário, consulta políticas internas e monta um plano personalizado.
+* **Suporte técnico:** Avalia histórico de chamados antes de sugerir uma solução.
+
+---
+
+#### 2.5.5.4. Ferramentas sugeridas
+
+* **CrewAI (planning modules)**
+* **LangChain Agent Executor com ReAct / Plan-and-Execute**
+* **A2A Protocol** para coordenação entre etapas
+
+---
+
+### 2.5.6. Arquiteturas Multiagente Coordenadas
+
+#### 2.5.6.1. Conceito
+
+* Vários agentes especializados **trabalhando juntos**.
+* Cada agente pode ter **papéis ou expertises diferentes**.
+* Há **coordenação** para atingir um objetivo mais complexo.
+* Comunicação entre agentes pode ser **direta ou mediada por um coordenador**.
+
+---
+
+#### 2.5.6.2. Aplicabilidade
+
+✅ Ideal para:
+
+* **Workflows empresariais com múltiplas etapas.**
+* Sistemas com **funções complexas ou especializadas.**
+* Divisão de tarefas entre **agentes especializados**.
+
+---
+
+#### 2.5.6.3. Exemplo ligado ao tema anterior
+
+* **Suporte complexo:**
+
+  * Um agente faz triagem inicial.
+  * Outro busca dados no CRM.
+  * Outro gera resposta customizada.
+* **Automação de processos:**
+
+  * Agente de extração de dados.
+  * Agente de análise.
+  * Agente de geração de relatório.
+
+---
+
+#### 2.5.6.4. Ferramentas sugeridas
+
+* **CrewAI (multi-agent teams)**
+* **A2A Protocol** para comunicação estruturada entre agentes.
+* **LangChain** com Chains e Tools componíveis.
+* **Langflow** para design visual de múltiplos agentes e ferramentas.
+
+---
+
+### 2.5.7. Comparativo resumido
+
+| Arquitetura      | Complexidade | Exemplo prático                       | Ferramentas sugeridas                |
+| ---------------- | ------------ | ------------------------------------- | ------------------------------------ |
+| **Autônomo**     | Média        | Geração automática de relatórios      | CrewAI, LangChain Agents             |
+| **Reativo**      | Baixa        | Chatbot de FAQ                        | LangFlow, Rasa                       |
+| **Deliberativo** | Alta         | Onboarding personalizado              | CrewAI planners, LangChain Executors |
+| **Multiagente**  | Muito alta   | Pipeline coordenado com especialistas | CrewAI teams, A2A Protocol, Langflow |
+
+---
+
+### 2.5.8. Exercício sugerido
+
+**Tempo estimado:** 10–15 minutos
+
+> **Objetivo:** Esboçar uma arquitetura para um caso real.
+
+✅ Escolha um caso de uso (atendimento, vendas, suporte técnico, onboarding, geração de relatórios).
+✅ Defina se ele é melhor resolvido com **arquitetura reativa, deliberativa, autônoma ou multiagente**.
+✅ Escreva em 3–5 frases como essa arquitetura funcionaria na prática.
+✅ (Opcional) Escolha ferramentas que você usaria para construir esse agente.
+
+---
+
+### 2.5.9. Conclusão do tópico
+
+> **Mensagem-chave:** A escolha da **arquitetura do agente** define o nível de inteligência, autonomia e personalização do seu sistema.
+
+Projetar agentes **não é apenas chamar um LLM**, mas **organizar memória, raciocínio e coordenação** para resolver problemas reais de forma eficiente.
+
+---
+
+**✅ Gostaria de manter assim ou fazer ajustes antes de seguirmos para o próximo tópico?**
